@@ -3,6 +3,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 import re
 from flask import Blueprint, session, render_template_string, request
 from db import get_connection
+from routes.login import is_authenticated
 
 viewReports_bp = Blueprint('viewReports', __name__)
 
@@ -332,15 +333,26 @@ VIEW_REPORTS_HTML = """<!DOCTYPE html>
         }
 
         select.innerHTML = '<option value="" disabled selected>Select an Activity Assignment</option>';
+        let autoSelectedId = null;
         matchingActs.forEach(act => {
             const opt = document.createElement('option');
             opt.value = act._id;
             opt.text = `Loco #${act.loco.number} - ${act.name}`;
+            const cleanActLoco = String(act.loco.number).replace(/^0+/, '');
+            const cleanCurLoco = String(currentLocoId || '').replace(/^0+/, '');
+            if (cleanActLoco && cleanCurLoco && cleanActLoco === cleanCurLoco && !autoSelectedId) {
+                opt.selected = true;
+                autoSelectedId = act._id;
+            }
             select.appendChild(opt);
         });
 
         selectGroup.style.display = 'block';
         statusText.innerHTML = "Choose a locomotive activity assignment from the dropdown below:";
+
+        if (autoSelectedId) {
+            onLocoSelected();
+        }
     } catch (e) {
         statusText.innerHTML = `<span style="color:red;">Connection error during verification: ${e.message}</span>`;
     }
@@ -376,9 +388,17 @@ VIEW_REPORTS_HTML = """<!DOCTYPE html>
         const activityDetails = detailsResult.data;
         const qcFiles = activityDetails.qcFiles || [];
         
-        const targetDoc = qcFiles.find(doc => 
-            doc.name && doc.name.toLowerCase().includes("in-process qc checklist for loco kavach installation")
+        let targetDoc = qcFiles.find(doc => 
+            doc.name && doc.name.toLowerCase().includes("in-process qc checklist")
+        ) || qcFiles.find(doc => 
+            doc.name && doc.name.toLowerCase().includes("qc checklist")
+        ) || qcFiles.find(doc => 
+            doc.name && doc.name.toLowerCase().includes("checklist")
         );
+
+        if (!targetDoc && qcFiles.length > 0) {
+            targetDoc = qcFiles[0];
+        }
 
         if (!targetDoc) {
             detailsDiv.innerHTML = `<span style="color:red;">Configuration Error: Could not find document slot matching <b>"In-Process QC Checklist for Loco Kavach Installation"</b> in this activity.</span>`;
@@ -446,9 +466,10 @@ VIEW_REPORTS_HTML = """<!DOCTYPE html>
 
 @viewReports_bp.route('/viewReports', methods=['GET', 'POST'])
 def viewReports():
-    username = session.get('username') or request.args.get('username') or request.args.get('user_id')
-    if not username:
+    if not is_authenticated():
+        session.clear()
         return '<script>alert("Unauthorized access. Please log in."); window.location.href="login.html";</script>', 401
+    username = session.get('username')
 
     employee_name = session.get('employee_name', 'Unknown Employee')
     role = session.get('role', 'user')
@@ -467,9 +488,6 @@ def viewReports():
             session['username'] = username
             session['employee_name'] = employee_name
             session['role'] = role
-
-        if request.args.get('role'):
-            role = request.args.get('role')
 
         if role == 'admin':
             sql = "SELECT id, file_name, upload_date, DATE_FORMAT(upload_date, '%H:%i') AS upload_time, user_id FROM report ORDER BY upload_date DESC"
