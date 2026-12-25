@@ -4196,7 +4196,8 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
       <td class="select">
         <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
-          <option value="Applicable">Applicable</option>
+          <option value="Installed">Installed</option>
+          <option value="Not Installed">Not Installed</option>
           <option value="Not Applicable">Not Applicable</option>
         </select>
       </td>
@@ -4224,11 +4225,12 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
     <tr id="row-1342">
       <td>5.11</td>
-      <td class="observation_text">Ensure 110v manifolds are supposed to be for 3PH EMU-MEMUs</td>
+      <td class="observation_text">Ensure 110v manifolds are Installed in both 3PH EMU/MEMUs</td>
       <td class="select">
         <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
-          <option value="Applicable">Applicable</option>
+          <option value="Installed">Installed</option>
+          <option value="Not Installed">Not Installed</option>
           <option value="Not Applicable">Not Applicable</option>
         </select>
       </td>
@@ -9954,7 +9956,7 @@ function getDropdownOptions(sno, observationStatus) {
     "11.3": ["Applied", "Not Applied", "Not Applicable"],
     "13.2,13.3": ["Verified and ok", "Not ok", "Not Applicable"],
     "16.1,16.2,16.3,16.4":  ["Yes", "No", "Not Applicable"],
-    "5.10,5.11": ["Applicable", "Not Applicable"],
+    "5.10,5.11": ["Installed", "Not Installed", "Not Applicable"],
     "3.10": ["Metal clamps implemented", "Metal clamps not implemented"]
 
   };
@@ -10646,7 +10648,7 @@ const deletedImagesMap = {}; // Tracks deleted image URLs for each observationID
 const mandatoryImageRowsBySection = {
   "3_0": ["3.1", "3.5", "3.7", "3.8", "3.11"],
   "4_0": ["4.1", "4.2"],
-  "5_0": ["5.2", "5.3", "5.5"],
+  "5_0": ["5.2", "5.3", "5.5", "5.10", "5.11"],
   "6_0": ["6.2", "6.3", "6.6", "6.8", "6.9", "6.10"],
   "7_0": ["7.1", "7.3"],
   "8_0": ["8.1", "8.2", "8.5", "8.7"],
@@ -10668,7 +10670,9 @@ function validateMandatoryImages(sectionID) {
     if (!mandatory.includes(sno)) return;       // not one of the must‑have rows
 
     const sel = tr.querySelector("select");
-    if (!sel || sel.value === "Select") return; // still default → skip
+    const statusVal = (sel?.value || "").trim();
+    if (!sel || statusVal === "Select") return; // still default → skip
+    if ((sno === "5.10" || sno === "5.11") && statusVal === "Not Applicable") return;
 
     // **NEW**: look for any <img> in the 5th cell
     const imgCell = tr.cells[4];
