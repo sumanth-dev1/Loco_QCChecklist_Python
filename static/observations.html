@@ -22,6 +22,7 @@
         .replace(/&#039;/g, "'");
       let s = decoded
         .replace(/<[^>]*>/g, "")
+        .replace(/\bDiesele\b/gi, "Diesel")
         .trim()
         .replace(/\s+/g, " ");
       if (s.includes("Actual:") || s.includes("Actual / ATR:") || s.includes("Serial:") || s.includes("Serial / ATR:") || s.includes("ATR:")) {
@@ -61,6 +62,7 @@
       "11.3": ["Applied", "Not Applied", "Not Applicable"],
       "13.2,13.3": ["Verified and ok", "Not ok", "Not Applicable"],
       "16.1,16.2,16.3,16.4": ["Yes", "No", "Not Applicable"],
+      "5.10,5.11": ["Applicable", "Not Applicable"],
       "3.10": ["Metal clamps implemented", "Metal clamps not implemented"]
 
     };
@@ -322,7 +324,7 @@
         grouped[section].push(obs);
       });
       const closedSet = new Set();
-      const totalPoints = 183;
+      const totalPoints = 185;
       Object.keys(grouped).sort((a, b) => Number(a) - Number(b)).forEach(section => {
         const sectionRows = grouped[section];
         if (section !== "1" && section !== "2") {
@@ -444,6 +446,7 @@
             case 'Applied':
             case 'Cables Connected':
             case 'Metal clamps implemented':
+            case 'Applicable':
             case 'Not Applicable':
             case 'Verified and ok':
             case 'No but accepted':
@@ -787,7 +790,7 @@
           }
         });
 
-        const totalPointsFixed = 183;
+        const totalPointsFixed = 185;
         const closedPoints = closedSet.size;
         const openPoints = Math.max(0, totalPointsFixed - closedPoints);
 

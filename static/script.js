@@ -4190,6 +4190,70 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
 </div>
    
     </tr>
+    <tr id="row-1341">
+      <td>5.10</td>
+      <td class="observation_text">Ensure 24v manifolds in both conventional EMU/MEMUs</td>
+      <td class="select">
+        <select id="status-dropdown" onchange="highlightSelect(this)">
+          <option value="Select">Select</option>
+          <option value="Applicable">Applicable</option>
+          <option value="Not Applicable">Not Applicable</option>
+        </select>
+      </td>
+      <td class="remarks">
+        <textarea placeholder="Add comments here if Not OK..." rows="2" cols="20"></textarea><br>
+      </td>
+      <td>
+        <button class="add-image" onclick="showUploadOptions(1341)">Add Image</button>
+        <div class="upload-options" id="upload-options-1341" style="display: none;">
+          <button class="add-image" onclick="startCamera(1341)">Camera</button>
+          <label for="file-input-1341" class="upload-label">Upload from Device</label>
+          <input type="file" id="file-input-1341" accept="image/*" multiple onchange="displayImages(this, 1341)">
+        </div>
+        <!-- Container for multiple images -->
+        <div id="image-container-1341"></div>
+        <!-- Camera Container -->
+        <div id="camera-container-1341" style="display: none;">
+          <video id="camera-1341" width="100%" height="auto" autoplay></video>
+          <button class="add-image" onclick="captureImage(1341)">Capture Image</button>
+          <button class="add-image" onclick="stopCamera(1341)">Stop Camera</button>
+          <button class="reverse-camera" onclick="switchCamera(1341)">🔄 Switch Camera</button>
+          <canvas id="canvas-1341" style="display: none;"></canvas>
+        </div>
+      </td>
+    </tr>
+    <tr id="row-1342">
+      <td>5.11</td>
+      <td class="observation_text">Ensure 110v manifolds are supposed to be for 3PH EMU-MEMUs</td>
+      <td class="select">
+        <select id="status-dropdown" onchange="highlightSelect(this)">
+          <option value="Select">Select</option>
+          <option value="Applicable">Applicable</option>
+          <option value="Not Applicable">Not Applicable</option>
+        </select>
+      </td>
+      <td class="remarks">
+        <textarea placeholder="Add comments here if Not OK..." rows="2" cols="20"></textarea><br>
+      </td>
+      <td>
+        <button class="add-image" onclick="showUploadOptions(1342)">Add Image</button>
+        <div class="upload-options" id="upload-options-1342" style="display: none;">
+          <button class="add-image" onclick="startCamera(1342)">Camera</button>
+          <label for="file-input-1342" class="upload-label">Upload from Device</label>
+          <input type="file" id="file-input-1342" accept="image/*" multiple onchange="displayImages(this, 1342)">
+        </div>
+        <!-- Container for multiple images -->
+        <div id="image-container-1342"></div>
+        <!-- Camera Container -->
+        <div id="camera-container-1342" style="display: none;">
+          <video id="camera-1342" width="100%" height="auto" autoplay></video>
+          <button class="add-image" onclick="captureImage(1342)">Capture Image</button>
+          <button class="add-image" onclick="stopCamera(1342)">Stop Camera</button>
+          <button class="reverse-camera" onclick="switchCamera(1342)">🔄 Switch Camera</button>
+          <canvas id="canvas-1342" style="display: none;"></canvas>
+        </div>
+      </td>
+    </tr>
     </tbody>
       </table>
       </div>
@@ -8087,7 +8151,7 @@ Is other end of the Chain/Sling securely fastened to RFID reader by using bolt p
     </tr>
     <tr id="row-768">
       <td>16.3</td>
-      <td class="observation_text"><b>Copper Tube :</b>Ensure that copper tube length is measured with respect to the connectivity  from loco pneumatics MR to ON/OFF Ball Cock, Solenoid Valve to HT Horn MR Pipe arrangements, as per approved drawing for WAP5, WAP7, WAG9, WAG7 and WAP4. This pneumatic arrangement is not required for Diesele locos.</td>
+      <td class="observation_text"><b>Copper Tube :</b>Ensure that copper tube length is measured with respect to the connectivity  from loco pneumatics MR to ON/OFF Ball Cock, Solenoid Valve to HT Horn MR Pipe arrangements, as per approved drawing for WAP5, WAP7, WAG9, WAG7 and WAP4. This pneumatic arrangement is not required for Diesel locos.</td>
       <td class="select">
        <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
@@ -8486,6 +8550,7 @@ function highlightSelect(selectElement) {
     value === "Matching" ||
     value === "Installed" ||
     value === "Verified and ok" ||
+    value === "Applicable" ||
     value === "Not Applicable" ||
     value === "Connected"
   ) {
@@ -9195,7 +9260,7 @@ function updateObservationsTable(sectionID, observations, sno) {
 
     // For the observation text cell, include the barcode input field only for section "2_0"
     let baseText = decodeHtmlEntities(observation.observation_text) || defaultTexts[S_no] || "N/A";
-    baseText = decodeHtmlEntities(baseText);
+    baseText = decodeHtmlEntities(baseText).replace(/\bDiesele\b/gi, "Diesel");
     if (sectionID === "2_0") {
       baseText = baseText.replace(/<input[^>]*>/gi, '').replace(/<br\s*[\/]?>/gi, '').trim();
     }
@@ -9889,6 +9954,7 @@ function getDropdownOptions(sno, observationStatus) {
     "11.3": ["Applied", "Not Applied", "Not Applicable"],
     "13.2,13.3": ["Verified and ok", "Not ok", "Not Applicable"],
     "16.1,16.2,16.3,16.4":  ["Yes", "No", "Not Applicable"],
+    "5.10,5.11": ["Applicable", "Not Applicable"],
     "3.10": ["Metal clamps implemented", "Metal clamps not implemented"]
 
   };
@@ -10540,7 +10606,7 @@ function highlightSelect(selectElement) {
     selectElement.style.backgroundColor = "green";
   } else if (selectElement.value === "Cables Not Connected") {
     selectElement.style.backgroundColor = "red";
-  } else if (selectElement.value === "Not Applicable") {
+  } else if (selectElement.value === "Not Applicable" || selectElement.value === "Applicable") {
     selectElement.style.backgroundColor = "green";
   } else if (selectElement.value === "Verified and ok") {
     selectElement.style.backgroundColor = "green";

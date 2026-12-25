@@ -7185,7 +7185,7 @@ else if (section === "16.0") {
     </tr>
     <tr id="row-768">
       <td>16.3</td>
-      <td class="observation_text"><b>Copper Tube :</b>Ensure that copper tube length is measured with respect to the connectivity  from loco pneumatics MR to ON/OFF Ball Cock, Solenoid Valve to HT Horn MR Pipe arrangements, as per approved drawing for WAP5, WAP7, WAG9, WAG7 and WAP4. This pneumatic arrangement is not required for Diesele locos.</td>
+      <td class="observation_text"><b>Copper Tube :</b>Ensure that copper tube length is measured with respect to the connectivity  from loco pneumatics MR to ON/OFF Ball Cock, Solenoid Valve to HT Horn MR Pipe arrangements, as per approved drawing for WAP5, WAP7, WAG9, WAG7 and WAP4. This pneumatic arrangement is not required for Diesel locos.</td>
       <td class="select">
        <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
