@@ -841,6 +841,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   
@@ -970,6 +971,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1032,6 +1034,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1096,6 +1099,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1158,6 +1162,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1221,6 +1226,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1284,6 +1290,7 @@ async function showSection(section) {
       <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
       <option value="Not Installed">Not Installed</option>
+      <option value="Not Applicable">Not Applicable</option>
     </select>
   </td>
   <td class="remarks">
@@ -1348,6 +1355,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1412,6 +1420,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1474,6 +1483,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1540,6 +1550,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1602,6 +1613,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1663,6 +1675,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1725,6 +1738,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1786,6 +1800,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1848,6 +1863,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1910,6 +1926,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -1972,6 +1989,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2034,6 +2052,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2095,6 +2114,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2156,6 +2176,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2217,6 +2238,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2278,6 +2300,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2339,6 +2362,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2400,6 +2424,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2462,6 +2487,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2524,6 +2550,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2586,6 +2613,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2648,6 +2676,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2710,6 +2739,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2773,6 +2803,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2835,6 +2866,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2897,6 +2929,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -2959,6 +2992,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -3022,6 +3056,7 @@ async function showSection(section) {
                 <option value="Not Matching">Not Matching</option>
       <option value="Manual">Manual</option>
                 <option value="Not Installed">Not Installed</option>
+                <option value="Not Applicable">Not Applicable</option>
               </select>
             </td>
             <td class="remarks">
@@ -3998,7 +4033,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
     <tr id="row-39">
       <td>5.4</td>
-      <td class="observation_text"><b>Cable Connections:</b>Verify the RIB Unit harness cable connections for MILB1, MILB2, MILB3, MC26, MC18 are properly terminated.</td>
+      <td class="observation_text"><b>Cable Connections:</b>Verify the RIB Unit harness cable connections for MIL B1, MIL B2, MIL B3, MC 26, MC 18 are properly terminated.</td>
       <td class="select">
            <select id="status-dropdown"  onchange="highlightSelect(this)">
           <option value="Select">Select</option>
@@ -4509,7 +4544,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
     <tr id="row-48">
       <td>6.8</td>
-      <td class="observation_text"><b>DMI-1 Cable Connection:</b>DMI-1 cable should be connected to MC1 at Loco Kavach unit.</td>
+      <td class="observation_text"><b>DMI-1 Cable Connection:</b>DMI-1 cable should be connected to MC 1 at Loco Kavach unit.</td>
       <td class="select">
         <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
@@ -4540,7 +4575,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
     <tr id="row-49">
       <td>6.9</td>
-      <td class="observation_text"><b>DMI 2 Cable Connection:</b>DMI-2 cable should be connected to MC3 at Loco Kavach unit.</td>
+      <td class="observation_text"><b>DMI 2 Cable Connection:</b>DMI-2 cable should be connected to MC 3 at Loco Kavach unit.</td>
       <td class="select">
         <select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
@@ -4918,7 +4953,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
 <tr id="row-5136">
       <td>8.3</td>
-      <td class="observation_text">Verify GPS-GSM Antenna1 from Base (From long-leg of antenna) height shall be &lt;= 310mm.</td>
+      <td class="observation_text">Verify GPS/GSM Antenna1 from Base (From long-leg of antenna) height shall be &lt;= 310mm.</td>
       <td class="select">
         Height: <input type="number" id="height-input-8-1" placeholder="Enter height (mm)" class="height-input" style="width: 150px; padding: 5px; font-size: 14px; margin-bottom: 5px;" oninput="handleHeightInput(this)"><br>
         <select id="status-dropdown" onchange="highlightSelect(this)">
@@ -4951,7 +4986,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
 <tr id="row-5146">
       <td>8.4</td>
-      <td class="observation_text">Verify GPS-GSM Antenna2 from Base (From long-leg of antenna) height shall be &lt;= 310mm.</td>
+      <td class="observation_text">Verify GPS/GSM Antenna2 from Base (From long-leg of antenna) height shall be &lt;= 310mm.</td>
       <td class="select">
         Height: <input type="number" id="height-input-8-1" placeholder="Enter height (mm)" class="height-input" style="width: 150px; padding: 5px; font-size: 14px; margin-bottom: 5px;" oninput="handleHeightInput(this)"><br>
         <select id="status-dropdown" onchange="highlightSelect(this)">
@@ -5017,7 +5052,7 @@ Ensure 2.80 mm diameter E6013 welding electrodes are used.</td>
     </tr>
 <tr id="row-5166">
       <td>8.6</td>
-      <td class="observation_text">Verify GPS-GSM Antenna height – from Rail Level height shall be &lt;= 3891mm.</td>
+      <td class="observation_text">Verify GPS/GSM Antenna height – from Rail Level height shall be &lt;= 3891mm.</td>
       <td class="select">
         Height: <input type="number" id="height-input-8-1" placeholder="Enter height (mm)" class="height-input" style="width: 150px; padding: 5px; font-size: 14px; margin-bottom: 5px;" oninput="handleHeightInput(this)"><br>
         <select id="status-dropdown" onchange="highlightSelect(this)">
@@ -7900,7 +7935,7 @@ Is other end of the Chain/Sling securely fastened to RFID reader by using bolt p
     </tr>
      <tr id="row-109">
       <td>15.7</td>
-      <td class="observation_text"><b>Cable trench:</b>Verify that RFID reader cables are routed properly through the loco trench without any overlaps and over-stress. Ensure that cable should not have any sharp bends in routing and mill connectors without any damage while routing.</td>
+      <td class="observation_text"><b>Cable trench:</b>Verify that RFID reader cables are routed properly through the loco trench without any overlaps and over-stress. Ensure that cable should not have any sharp bends in routing and MIL connectors without any damage while routing.</td>
       <td class="select"><select id="status-dropdown" onchange="highlightSelect(this)">
           <option value="Select">Select</option>
           <option value="Routing Done">Routing Done</option>
@@ -9931,7 +9966,7 @@ function getDropdownOptions(sno, observationStatus) {
   }
   const specificOptions = {
     "2.1": ["Present", "Not Present"],
-    "2.38,2.39,2.40,2.3": ["Matching", "Not Matching", "Manual", "Not Installed", "Not Applicable"], "2.2,2.4,2.5,2.6,2.7,2.8,2.9,2.10,2.11,2.12,2.13,2.14,2.15,2.16,2.17,2.18,2.19,2.20,2.21,2.22,2.23,2.24,2.25,2.26,2.27,2.28,2.29,2.30,2.31,2.32,2.33,2.34,2.35,2.36,2.37": ["Matching", "Not Matching", "Manual", "Not Installed"],
+    "2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,2.10,2.11,2.12,2.13,2.14,2.15,2.16,2.17,2.18,2.19,2.20,2.21,2.22,2.23,2.24,2.25,2.26,2.27,2.28,2.29,2.30,2.31,2.32,2.33,2.34,2.35,2.36,2.37,2.38,2.39,2.40": ["Matching", "Not Matching", "Manual", "Not Installed", "Not Applicable"],
     "3.6,14.13": ["Matching", "Not Matching"],
     "8.1,8.2,8.3,8.4,8.5,8.6": ["Yes", "No", "Accepted with Deviation", "No but accepted"],
     "3.3,3.4,3.5,3.5.1,3.5.2,3.12,3.13,6.2,6.4,6.7,7.2,9.1-9.6,14.2,14.6,15.2,15.4,15.10,15.5,15.5.1,3.12,3.13,5.7,6.10,6.11,5.1,14.8,5.2,5.3,9.7,5.8,5.7,15.9,8.7,8.8,8.9,8.10,8.13.1,8.13.2,8.13.3,8.13.4": ["Yes", "No"],
